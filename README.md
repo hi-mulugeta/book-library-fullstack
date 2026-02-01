@@ -26,3 +26,18 @@ A complete book library management system built with the MERN stack (MongoDB, Ex
 git clone https://github.com/hi-mulugeta/book-library-fullstack.git
 cd book-library-fullstack
 ```
+
+```text
+book-library-fullstack/
+├── client/           # React frontend
+│   ├── src/
+│   ├── package.json
+│   └── README.md
+├── server/           # Node.js backend
+│   ├── src/
+│   ├── package.json
+│   └── README.md
+├── .gitignore
+├── package.json      # Root package.json (optional)
+└── README.md         # Combined README
+```
